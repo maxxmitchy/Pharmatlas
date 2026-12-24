@@ -1,0 +1,6 @@
+{
+  "name": "Pharmacology Mastery 300",
+  "description": "An advanced clinical pharmacology education, active-recall mastery, visual medical atlas, and social media publishing platform covering 300 essential medicines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

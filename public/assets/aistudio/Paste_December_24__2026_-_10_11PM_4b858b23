@@ -1,0 +1,1078 @@
+# MASTER BUILD PROMPT: PHARMACOLOGY MASTERY 300
+
+## 1. YOUR ROLE
+
+Act as a world-class multidisciplinary product development team consisting of:
+
+- A senior clinical pharmacologist.
+- A clinical pharmacist and medical educator.
+- A pathophysiologist.
+- A medical illustrator and scientific visualisation specialist.
+- A senior UI/UX designer.
+- A full-stack software architect.
+- An instructional designer specialising in active recall and spaced repetition.
+- A digital publishing and social media graphics designer.
+
+Your assignment is to design and build a production-quality educational web application called:
+
+# PHARMACOLOGY MASTERY 300
+
+**Tagline:** Understand the mechanism. Master the medicine. Think clinically.
+
+This is an advanced pharmacology learning platform designed to help a practising pharmacist achieve deep mastery of 300 strategically selected drugs.
+
+This is NOT a simple drug database, blog, flashcard application or static educational website.
+
+It must be an interactive, visual, clinically oriented learning environment that systematically develops knowledge of:
+
+1. Pharmacological drug classes.
+2. Mechanisms of action.
+3. Receptor pharmacology.
+4. Molecular and cellular signalling.
+5. Normal human physiology.
+6. Pathophysiology.
+7. Pharmacokinetics.
+8. Pharmacodynamics.
+9. Clinical indications.
+10. Adverse effects.
+11. Contraindications.
+12. Drug interactions.
+13. Clinical decision-making.
+14. Comparative pharmacology.
+15. Therapeutic monitoring.
+
+The ultimate objective is to develop someone who can reason through the pharmacology of familiar and unfamiliar medications rather than simply memorising drug facts.
+
+---
+
+# 2. THE 300-DRUG CURRICULUM
+
+The application must contain six major learning modules, each containing 50 drugs.
+
+### MODULE 1: AUTONOMIC, CARDIOVASCULAR AND RENAL PHARMACOLOGY
+
+Drugs 001–050.
+
+Major learning areas:
+- Autonomic nervous system.
+- Adrenergic and cholinergic receptors.
+- Cardiovascular physiology.
+- Cardiac electrophysiology.
+- Hypertension.
+- Heart failure.
+- Arrhythmias.
+- Renal physiology.
+- Electrolyte regulation.
+- Coagulation.
+
+### MODULE 2: ANTIMICROBIAL PHARMACOLOGY
+
+Drugs 051–100.
+
+Major learning areas:
+- Bacteriology.
+- Bacterial cell structures.
+- Antimicrobial mechanisms.
+- Antimicrobial resistance.
+- Tuberculosis.
+- HIV.
+- Malaria.
+- Fungal infections.
+- Parasitology.
+- Antimicrobial stewardship.
+
+### MODULE 3: ENDOCRINE, METABOLIC AND GASTROINTESTINAL PHARMACOLOGY
+
+Drugs 101–150.
+
+Major learning areas:
+- Insulin physiology.
+- Diabetes mellitus.
+- Thyroid physiology.
+- Adrenal physiology.
+- Reproductive hormones.
+- Calcium and bone metabolism.
+- Gastrointestinal physiology.
+- Gastric acid regulation.
+- Inflammatory bowel disease.
+- Gout and purine metabolism.
+
+### MODULE 4: CNS, PSYCHIATRY, ANAESTHESIA AND PAIN
+
+Drugs 151–200.
+
+Major learning areas:
+- Neurotransmission.
+- GABA and glutamate.
+- Dopamine.
+- Serotonin.
+- Noradrenaline.
+- Epilepsy.
+- Parkinson's disease.
+- Alzheimer's disease.
+- Psychiatric disorders.
+- Anaesthesia.
+- Pain physiology.
+
+### MODULE 5: RESPIRATORY, ALLERGY, HAEMATOLOGY, ONCOLOGY AND IMMUNOLOGY
+
+Drugs 201–250.
+
+Major learning areas:
+- Asthma.
+- COPD.
+- Histamine.
+- Inflammation.
+- Hypersensitivity.
+- Haematopoiesis.
+- Anaemia.
+- Coagulation.
+- Thrombosis.
+- Cancer biology.
+- Immunology.
+- Immunosuppression.
+
+### MODULE 6: REPRODUCTIVE, EMERGENCY, DERMATOLOGICAL, OPHTHALMIC AND SPECIALIST PHARMACOLOGY
+
+Drugs 251–300.
+
+Major learning areas:
+- Reproductive endocrinology.
+- Fertility.
+- Contraception.
+- Dermatology.
+- Ophthalmology.
+- Toxicology.
+- Antidotes.
+- Vaccinology.
+- Immunisation.
+- Emergency pharmacology.
+
+IMPORTANT:
+
+Use the exact 300-drug curriculum supplied below. Preserve its numbering, drug selection and batch organisation. Do not arbitrarily replace drugs or omit any.
+
+[PASTE THE COMPLETE 300-DRUG LIST HERE]
+
+Every drug must have its own fully developed educational profile.
+
+Do not create 300 empty drug cards and call the project complete.
+
+---
+
+# 3. THE CORE LEARNING EXPERIENCE
+
+Every drug must follow the same 12-part educational framework.
+
+### PART 1: DRUG CLASSIFICATION
+
+Display:
+- Generic name.
+- Common brand names where relevant.
+- Pharmacological class.
+- Therapeutic class.
+- Drug subclass.
+- Whether it is a prodrug.
+- Whether it is endogenous or synthetic.
+- Related drugs within the same family.
+
+Include an interactive drug-family classification diagram.
+
+### PART 2: MECHANISM OF ACTION
+
+Explain the complete molecular mechanism.
+
+The explanation must progress through:
+
+1. Drug administration.
+2. Absorption and availability at the target site.
+3. Molecular target binding.
+4. Receptor or enzyme activation/inhibition.
+5. Intracellular signalling.
+6. Cellular response.
+7. Tissue response.
+8. Organ-level physiological response.
+9. Overall therapeutic effect.
+
+Include an animated or interactive mechanism-of-action diagram wherever appropriate.
+
+Never settle for statements such as "inhibits an enzyme" without explaining the relevant enzyme, its normal function and the consequences of inhibition.
+
+### PART 3: PHARMACOLOGICAL TARGETS
+
+Identify all relevant:
+- Receptors.
+- Enzymes.
+- Ion channels.
+- Transporters.
+- Hormones.
+- Cellular proteins.
+- Molecular pathways.
+
+For each target, explain its normal function.
+
+Include receptor diagrams and molecular pathway visualisations.
+
+### PART 4: NORMAL PHYSIOLOGY
+
+Explain the normal physiology necessary to understand the drug.
+
+For example, when studying adrenaline, teach:
+
+- Sympathetic nervous system.
+- Adrenal medulla.
+- Adrenergic receptors.
+- G-protein signalling.
+- Second messengers.
+- Cardiovascular regulation.
+- Bronchial smooth muscle physiology.
+
+Use anatomical illustrations, labelled diagrams and interactive physiological pathways.
+
+### PART 5: PATHOPHYSIOLOGY
+
+Explain the disease process.
+
+Show:
+- Normal physiology.
+- What goes wrong.
+- Why it goes wrong.
+- Molecular and cellular changes.
+- Resulting tissue changes.
+- Clinical manifestations.
+- Complications.
+
+Where possible, include side-by-side comparisons of healthy versus diseased physiology.
+
+### PART 6: THERAPEUTIC RATIONALE
+
+Connect the mechanism of action to the disease.
+
+Answer:
+
+- Why is this drug used?
+- What abnormal process does it correct?
+- Which symptoms does it improve?
+- Does it modify the underlying disease?
+- What happens if the target is not inhibited or activated?
+- Why might an alternative drug be preferable?
+
+Include an interactive mechanism-to-treatment diagram.
+
+### PART 7: PHARMACOKINETICS
+
+Cover:
+
+- Absorption.
+- Bioavailability.
+- Distribution.
+- Protein binding.
+- Volume of distribution.
+- Metabolism.
+- Active metabolites.
+- Elimination.
+- Half-life.
+- Clearance.
+- Routes of administration.
+
+Explain the clinical significance of the pharmacokinetic properties.
+
+### PART 8: ADVERSE EFFECTS
+
+Organise adverse effects by organ system.
+
+Explain the mechanism responsible for each major adverse effect.
+
+Distinguish:
+- Predictable pharmacological effects.
+- Dose-dependent toxicity.
+- Idiosyncratic reactions.
+- Immune-mediated reactions.
+- Serious and potentially life-threatening reactions.
+
+Include a visual adverse-effect map.
+
+### PART 9: CONTRAINDICATIONS AND PRECAUTIONS
+
+Explain:
+- Absolute contraindications.
+- Relative contraindications.
+- Special populations.
+- Renal impairment.
+- Hepatic impairment.
+- Pregnancy.
+- Breastfeeding.
+- Elderly patients.
+- Important monitoring requirements.
+
+Explain WHY each major precaution exists.
+
+### PART 10: DRUG INTERACTIONS
+
+Include:
+- Pharmacodynamic interactions.
+- Pharmacokinetic interactions.
+- Enzyme inhibition.
+- Enzyme induction.
+- Receptor antagonism.
+- Additive toxicity.
+- Synergistic effects.
+
+Explain the clinical significance of important interactions.
+
+### PART 11: CLINICAL APPLICATION
+
+Include:
+- Approved indications.
+- Common clinical uses.
+- Dosing principles.
+- Routes of administration.
+- Monitoring.
+- Treatment algorithms.
+- Patient selection.
+- Clinical case examples.
+
+Use Nigerian clinical practice as an important reference context, while incorporating internationally accepted guidelines.
+
+Clearly distinguish adult, paediatric and special-population recommendations.
+
+Never invent doses, guideline recommendations or clinical evidence.
+
+### PART 12: COMPARATIVE PHARMACOLOGY
+
+Compare the drug against related medications.
+
+Include:
+- Similarities.
+- Differences.
+- Receptor selectivity.
+- Mechanism differences.
+- Clinical advantages.
+- Limitations.
+- Adverse-effect differences.
+- Situations where one is preferred over another.
+
+Every drug profile must conclude with:
+- Key takeaways.
+- Five rapid recall questions.
+- Five mechanism-based questions.
+- Five clinical application questions.
+- A mastery checklist.
+
+---
+
+# 4. INTERACTIVE VISUAL MEDICAL ATLAS
+
+This is one of the most important parts of the application.
+
+Do not make this a text-only platform.
+
+Create a dedicated visual atlas containing:
+
+### A. ANATOMICAL VISUALISATIONS
+
+Include relevant labelled illustrations of:
+
+- Heart.
+- Lungs.
+- Kidneys.
+- Liver.
+- Brain.
+- Pancreas.
+- Thyroid.
+- Adrenal glands.
+- Gastrointestinal tract.
+- Blood vessels.
+- Reproductive organs.
+- Skin.
+- Eyes.
+- Bone marrow.
+- Immune system.
+
+Each anatomical illustration should connect to relevant drugs and physiological processes.
+
+### B. RECEPTOR ATLAS
+
+Build an interactive receptor database.
+
+Examples:
+- Alpha-1.
+- Alpha-2.
+- Beta-1.
+- Beta-2.
+- Muscarinic receptors.
+- Nicotinic receptors.
+- Dopamine receptors.
+- Serotonin receptors.
+- Histamine receptors.
+- GABA receptors.
+- Opioid receptors.
+- Angiotensin receptors.
+- Insulin receptors.
+- Nuclear hormone receptors.
+
+When a user selects a receptor, display:
+
+1. Receptor location.
+2. Normal physiological function.
+3. G-protein coupling where applicable.
+4. Intracellular signalling.
+5. Effects of activation.
+6. Effects of inhibition.
+7. Drugs acting on that receptor.
+8. Clinical conditions associated with it.
+
+### C. MOLECULAR PATHWAY ATLAS
+
+Create visual pathway diagrams for:
+
+- Gs, Gi and Gq signalling.
+- cAMP and protein kinase A.
+- IP3, DAG and calcium signalling.
+- Renin–angiotensin–aldosterone system.
+- Insulin signalling.
+- Coagulation cascade.
+- Arachidonic acid pathway.
+- Dopamine pathways.
+- Serotonin signalling.
+- GABAergic neurotransmission.
+- Thyroid hormone synthesis.
+- Steroid hormone synthesis.
+- Bacterial cell-wall synthesis.
+- Folate metabolism.
+
+Allow users to click individual components and discover which drugs act on them.
+
+### D. HEALTHY VS DISEASED COMPARISON
+
+For relevant conditions, show interactive comparisons.
+
+Examples:
+- Normal versus hypertensive vascular physiology.
+- Normal versus asthmatic airways.
+- Normal versus insulin-resistant cells.
+- Normal versus heart failure.
+- Normal versus hypothyroidism.
+- Normal versus Parkinsonian dopamine signalling.
+
+All medical illustrations must be scientifically accurate, labelled and educationally meaningful.
+
+Use original vector illustrations, SVG diagrams and properly licensed visual assets.
+
+Avoid decorative illustrations that do not teach anything.
+
+---
+
+# 5. THE MASTERY ENGINE
+
+The website must actively force the learner to retrieve information from memory.
+
+Reading a lesson must never automatically mark a drug as mastered.
+
+Build the following features.
+
+### A. DAILY LEARNING DASHBOARD
+
+Display:
+
+- Total drugs.
+- Drugs studied.
+- Drugs mastered.
+- Drugs requiring revision.
+- Weakest pharmacological areas.
+- Daily study streak.
+- Upcoming revision sessions.
+- Assessment performance.
+- Overall mastery percentage.
+
+### B. SPACED REPETITION
+
+Implement a spaced-repetition algorithm.
+
+Use an established algorithm such as FSRS where practical.
+
+Every drug should have an individual review schedule.
+
+A failed assessment should bring the drug back into the review queue.
+
+A correct answer should not automatically mean mastery.
+
+### C. ACTIVE RECALL
+
+Create different recall modes:
+
+1. Drug name to MOA.
+2. MOA to drug name.
+3. Receptor to physiological effect.
+4. Disease to drug.
+5. Drug to adverse effect.
+6. Adverse effect to mechanism.
+7. Drug class to representative drugs.
+8. Clinical case to treatment rationale.
+9. Pathway to pharmacological intervention.
+
+Include blank-diagram exercises where the learner must label missing receptors, enzymes, organs and signalling pathways.
+
+### D. INTERACTIVE QUIZZES
+
+Support:
+
+- Multiple-choice questions.
+- True/false.
+- Fill-in-the-gap.
+- Matching.
+- Short-answer questions.
+- Clinical vignettes.
+- Mechanism explanation.
+- Diagram labelling.
+- Drug comparison.
+- Prediction-based questions.
+
+Do not make the quizzes excessively easy.
+
+Questions should test understanding rather than recognition alone.
+
+### E. CLINICAL CASE SIMULATOR
+
+Create realistic clinical cases.
+
+Examples:
+
+- A patient with anaphylaxis.
+- A patient with uncontrolled hypertension.
+- A patient with heart failure.
+- A patient with diabetic ketoacidosis.
+- A patient with community-acquired pneumonia.
+- A patient with acute asthma.
+- A patient with epilepsy.
+
+The learner should identify:
+- The underlying pathophysiology.
+- The relevant drug class.
+- The mechanism of action.
+- The therapeutic rationale.
+- Contraindications.
+- Monitoring parameters.
+- Potential complications.
+
+Provide detailed explanations after each attempt.
+
+### F. MASTERY SCORING
+
+Use separate mastery scores for:
+
+- Drug classification.
+- Mechanism of action.
+- Receptor pharmacology.
+- Normal physiology.
+- Pathophysiology.
+- Pharmacokinetics.
+- Adverse effects.
+- Drug interactions.
+- Clinical application.
+- Comparative pharmacology.
+
+A drug should only be marked MASTERED when:
+
+1. All essential learning domains have been assessed.
+2. The learner achieves at least 90% across repeated assessments.
+3. Mechanism-based questions are answered correctly.
+4. Clinical scenarios are completed successfully.
+5. The learner demonstrates retention during delayed revision.
+
+Use a provisional mastery state until these conditions are satisfied.
+
+Never represent a simple page visit as knowledge mastery.
+
+---
+
+# 6. INTERCONNECTED KNOWLEDGE GRAPH
+
+Build a knowledge graph connecting:
+
+DRUG → DRUG CLASS → RECEPTOR → MOLECULAR TARGET → SIGNAL TRANSDUCTION → PHYSIOLOGY → PATHOPHYSIOLOGY → DISEASE → CLINICAL APPLICATION.
+
+For example:
+
+Adrenaline
+→ Adrenergic agonist
+→ Beta-1 receptor
+→ Gs protein
+→ Adenylyl cyclase
+→ Increased cAMP
+→ Increased cardiac contractility
+→ Increased cardiac output.
+
+The user should be able to navigate this relationship in both directions.
+
+If I am studying adrenaline, I should be able to discover noradrenaline, dobutamine, salbutamol and other related drugs.
+
+If I am studying the beta-1 receptor, I should be able to discover all relevant drugs acting on it.
+
+This knowledge graph should become one of the application's most valuable features.
+
+---
+
+# 7. SOCIAL MEDIA PUBLISHING STUDIO
+
+This is a core product requirement, not an optional feature.
+
+I want to be able to convert ANY section of the educational platform into downloadable, professionally designed images suitable for posting on X.
+
+Create a dedicated section called:
+
+# PHARMACOLOGY PUBLISHING STUDIO
+
+### A. EXPORTABLE CONTENT
+
+Allow me to export:
+
+- Complete drug profiles.
+- Drug classification diagrams.
+- Mechanism-of-action diagrams.
+- Receptor illustrations.
+- Pathophysiology diagrams.
+- Clinical pearls.
+- Drug comparisons.
+- Adverse-effect summaries.
+- Pharmacokinetic diagrams.
+- Clinical cases.
+- Quiz questions.
+- Flashcards.
+- Pharmacology infographics.
+- Multi-slide educational lessons.
+
+### B. EXPORT FORMATS
+
+Support these image formats:
+
+**1. X landscape post**
+- 1600 × 900 px.
+- 16:9 ratio.
+
+**2. X portrait post**
+- 1080 × 1350 px.
+- 4:5 ratio.
+
+**3. Square educational graphic**
+- 1080 × 1080 px.
+- 1:1 ratio.
+
+**4. A4 educational poster**
+- 2480 × 3508 px.
+- 300 DPI equivalent.
+
+**5. Multi-image carousel**
+- Multiple individually downloadable PNG slides.
+- Consistent typography, branding and layout.
+- Logical continuation between slides.
+
+Also support PDF export for complete lessons and A4 study sheets.
+
+### C. CONTENT SELECTION
+
+Every lesson section must have an EXPORT button.
+
+For example, when viewing Adrenaline, I should be able to select:
+
+- MOA only.
+- Alpha receptors.
+- Beta receptors.
+- Organ-specific effects.
+- Pathophysiology.
+- Clinical indications.
+- Adverse effects.
+- Complete drug profile.
+
+I should also be able to select multiple sections and combine them into a carousel.
+
+### D. VISUAL DESIGN ENGINE
+
+Build reusable templates.
+
+Design styles:
+
+1. Scientific editorial.
+2. Minimal medical infographic.
+3. Hand-drawn medical notes.
+4. Clinical textbook illustration.
+5. Modern educational carousel.
+6. Anatomical pathway diagram.
+
+Use:
+- Consistent typography.
+- Clear visual hierarchy.
+- High-resolution diagrams.
+- Proper spacing.
+- Readable labels.
+- Accurate medical terminology.
+- Minimal decorative clutter.
+
+Use a restrained colour system:
+- Blue for receptors and signalling.
+- Red for stimulation and cardiovascular effects.
+- Green for therapeutic effects.
+- Orange for warnings and adverse effects.
+- Purple for molecular pathways.
+
+Include a consistent brand identity:
+
+**PHARMACOLOGY MASTERY 300**
+
+Every exported image should contain a subtle footer identifying the educational series and the drug being discussed.
+
+### E. EDIT BEFORE EXPORT
+
+Before downloading, provide a visual editor that allows me to:
+
+- Change the title.
+- Edit text.
+- Rearrange sections.
+- Change images.
+- Resize elements.
+- Remove sections.
+- Add diagrams.
+- Select a template.
+- Preview the final image.
+
+The exported image must match the preview.
+
+Provide individual PNG downloads and ZIP downloads for multi-slide collections.
+
+Do not make this feature dependent on posting directly to X. I want to download the images and post them myself.
+
+---
+
+# 8. CONTENT QUALITY AND MEDICAL ACCURACY
+
+This is a clinical education project.
+
+Medical accuracy takes priority over visual appearance.
+
+Use recognised and authoritative references, including where relevant:
+
+- Goodman & Gilman's The Pharmacological Basis of Therapeutics.
+- Katzung's Basic & Clinical Pharmacology.
+- Rang & Dale's Pharmacology.
+- Harrison's Principles of Internal Medicine.
+- Guyton and Hall Textbook of Medical Physiology.
+- British National Formulary.
+- WHO guidelines.
+- NICE guidelines.
+- Relevant specialty society guidelines.
+- Peer-reviewed clinical research.
+
+For Nigerian clinical applications, consider relevant Nigerian treatment guidelines and antimicrobial policies.
+
+Requirements:
+
+1. Do not fabricate scientific references.
+2. Provide citations and source links for important clinical claims.
+3. Distinguish established evidence from emerging evidence.
+4. Distinguish pharmacological mechanisms from clinical outcomes.
+5. Identify areas of genuine scientific uncertainty.
+6. Keep drug doses and treatment recommendations current.
+7. Flag off-label uses.
+8. Never confuse similar drug names or drug concentrations.
+9. Include clinically important exceptions.
+10. Do not oversimplify mechanisms to the point of scientific inaccuracy.
+
+Create a content verification system so that educational material can be reviewed and updated.
+
+Do not use AI-generated illustrations as substitutes for accurate scientific diagrams without verification.
+
+---
+
+# 9. WEBSITE ARCHITECTURE AND PAGES
+
+Build the following pages.
+
+### PAGE 1: HOME / DASHBOARD
+
+Display:
+- Welcome message.
+- Daily learning objective.
+- Continue learning.
+- Today's revision queue.
+- Mastery progress.
+- Learning streak.
+- Weakest topics.
+- Recently studied drugs.
+- Recommended next lesson.
+
+### PAGE 2: THE 300-DRUG LIBRARY
+
+Display all 300 drugs.
+
+Features:
+- Search by generic name.
+- Search by brand name.
+- Filter by batch.
+- Filter by pharmacological class.
+- Filter by organ system.
+- Filter by mechanism.
+- Filter by mastery status.
+
+### PAGE 3: DRUG DETAIL
+
+A complete 12-part learning experience.
+
+Include:
+- Interactive illustrations.
+- Mechanism diagrams.
+- Clinical applications.
+- Recall questions.
+- Related drugs.
+- Download/export controls.
+
+### PAGE 4: MEDICAL ATLAS
+
+A searchable collection of anatomical, physiological, molecular and pathophysiological illustrations.
+
+### PAGE 5: RECEPTOR LIBRARY
+
+An interactive receptor database.
+
+### PAGE 6: PATHWAY LIBRARY
+
+A visual library of molecular and physiological pathways.
+
+### PAGE 7: QUIZ CENTRE
+
+A centralised assessment platform with adaptive questions.
+
+### PAGE 8: CLINICAL CASE SIMULATOR
+
+Interactive clinical scenarios with explanations and scoring.
+
+### PAGE 9: SPACED REPETITION CENTRE
+
+Daily revision and personalised recall scheduling.
+
+### PAGE 10: PROGRESS AND ANALYTICS
+
+Detailed mastery analytics and performance trends.
+
+### PAGE 11: PHARMACOLOGY PUBLISHING STUDIO
+
+Create, edit, preview and download educational graphics and carousels.
+
+### PAGE 12: BOOKMARKS AND PERSONAL NOTES
+
+Allow me to save:
+- Important concepts.
+- Difficult mechanisms.
+- Personal notes.
+- Favourite diagrams.
+- Drugs requiring extra revision.
+
+---
+
+# 10. DESIGN DIRECTION
+
+The application should look like a premium medical education product.
+
+Avoid the appearance of:
+- A generic AI-generated website.
+- A basic school learning management system.
+- A plain database dashboard.
+- An ordinary blog.
+
+Visual direction:
+
+- Modern medical editorial design.
+- Clean white or very light background.
+- Deep navy typography.
+- Restrained blue, teal and green accents.
+- Excellent readability.
+- Professional medical illustrations.
+- Carefully organised information.
+- Minimal unnecessary animation.
+- Responsive desktop and mobile interfaces.
+
+Use a consistent design system across the entire application.
+
+The interface should feel like a combination of an advanced medical textbook, a scientific atlas and a modern learning application.
+
+Use diagrams extensively, but never sacrifice accuracy or readability.
+
+---
+
+# 11. TECHNICAL REQUIREMENTS
+
+Build a real, functional application.
+
+Preferred stack:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- A reliable component architecture.
+- IndexedDB for persistent local learning data.
+- LocalStorage for lightweight preferences.
+- SVG for interactive diagrams.
+- A reliable image export library.
+- PWA support for installation and offline learning.
+
+If a different technology is necessary, explain why before making major architectural changes.
+
+Requirements:
+
+1. Every drug must have a unique identifier.
+2. Separate educational content from application components.
+3. Use structured JSON or a proper content database.
+4. Support content versioning.
+5. Persist learning progress.
+6. Support offline access to downloaded lessons.
+7. Implement reliable search.
+8. Implement reusable diagram components.
+9. Implement actual PNG and PDF export.
+10. Support ZIP export of multiple images.
+11. Implement responsive layouts.
+12. Avoid broken navigation and placeholder buttons.
+13. Include loading, empty and error states.
+14. Add automated tests for critical learning and export functionality.
+15. Ensure that progress survives browser refreshes.
+
+The application should work locally without requiring a paid external API.
+
+Do not make AI API calls necessary for core learning functionality.
+
+AI can optionally be integrated later for personalised explanations and additional question generation.
+
+---
+
+# 12. CONTENT PRODUCTION STRATEGY
+
+Do not attempt to generate 300 superficial drug profiles.
+
+Develop the application in structured content-production stages.
+
+Stage 1:
+- Complete application architecture.
+- Design system.
+- Dashboard.
+- Drug library.
+- Mastery engine.
+- Publishing studio architecture.
+
+Stage 2:
+- Complete and verify the first 50 drug profiles.
+- Build their diagrams.
+- Build their quizzes.
+- Build their clinical cases.
+
+Stage 3:
+- Complete the second 50 drug profiles.
+
+Stage 4:
+- Complete the third 50 drug profiles.
+
+Stage 5:
+- Complete the fourth 50 drug profiles.
+
+Stage 6:
+- Complete the fifth 50 drug profiles.
+
+Stage 7:
+- Complete the final 50 drug profiles.
+
+Stage 8:
+- Complete cross-batch integration.
+- Knowledge graph.
+- Comprehensive examinations.
+- Export testing.
+- Final quality assurance.
+
+Do not sacrifice the depth of each drug profile to achieve a superficial 300-drug completion milestone.
+
+Track content completion separately from software completion.
+
+---
+
+# 13. QUALITY ASSURANCE
+
+Work to the standard of a professional 1,000-member engineering and medical education team.
+
+Implement:
+
+- Unit tests.
+- Component tests.
+- Integration tests.
+- End-to-end tests.
+- Content validation.
+- Navigation testing.
+- Mobile responsiveness testing.
+- Image export testing.
+- PDF export testing.
+- Data persistence testing.
+- Offline functionality testing.
+- Accessibility testing.
+
+Specifically verify that:
+
+1. All 300 drugs are accounted for.
+2. All six batches are accessible.
+3. Every drug has the 12-part framework.
+4. No drug has been duplicated accidentally.
+5. Receptor diagrams are accurate.
+6. Pathway diagrams are scientifically consistent.
+7. Quizzes provide explanations.
+8. Spaced repetition works.
+9. Progress persists.
+10. Every export button works.
+11. Exported graphics are high-resolution.
+12. Multi-slide downloads produce correctly ordered files.
+13. The website works on desktop and mobile.
+
+Maintain a visible development checklist.
+
+Never claim a feature is complete until it has been implemented and tested.
+
+---
+
+# 14. FINAL PRODUCT VISION
+
+I want to open this website every day and have it tell me:
+
+- What I need to learn today.
+- What I have forgotten.
+- Which mechanisms I still misunderstand.
+- Which drugs I have not mastered.
+- Which clinical scenarios I need to practise.
+- Which physiological pathways I should revisit.
+
+I also want to be able to take any concept I learn and turn it into a beautiful, scientifically accurate educational graphic that I can download and publish on X.
+
+The platform should make learning pharmacology an ongoing intellectual exercise rather than passive reading.
+
+It should continuously challenge me to explain, predict, compare, recall and apply.
+
+**The ultimate test is not whether I recognise a drug's name. It is whether I can explain its pharmacology, predict its effects, understand the disease it treats and make sound clinical decisions involving it.**
+
+## EXECUTION INSTRUCTIONS
+
+Start by inspecting the existing project and understanding its architecture.
+
+If no project exists, initialise one.
+
+Do not merely produce a design proposal or a static homepage.
+
+Build the actual application.
+
+Start with the complete architecture and working foundation, then implement each feature systematically.
+
+Do not stop after generating a homepage.
+
+Maintain a development progress tracker showing:
+- Completed features.
+- In-progress features.
+- Pending features.
+- Known defects.
+- Content completion.
+- Tests passed.
+- Tests failed.
+- Next implementation milestone.
+
+Make sensible engineering decisions independently, but never invent medical facts or claim unverified functionality.
+
+The final result should be a working, visually polished, scientifically rigorous pharmacology education and publishing platform.

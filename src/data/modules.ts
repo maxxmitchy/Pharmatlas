@@ -1,0 +1,88 @@
+import type { ModuleMeta } from '../types/pharmacology';
+
+export const MODULES: ModuleMeta[] = [
+  {
+    number: 1,
+    title: 'Autonomic, Cardiovascular & Renal Pharmacology',
+    shortTitle: 'Autonomic, CV & Renal',
+    range: '001–050',
+    areas: [
+      'Autonomic nervous system',
+      'Adrenergic & cholinergic receptors',
+      'Cardiovascular physiology & electrophysiology',
+      'Hypertension, heart failure & arrhythmias',
+      'Renal physiology, diuretics & antiplatelets',
+    ],
+    accentColor: '#0284C7',
+  },
+  {
+    number: 2,
+    title: 'Antimicrobial Pharmacology',
+    shortTitle: 'Antimicrobials',
+    range: '051–100',
+    areas: [
+      'Bacteriology & bacterial cell structures',
+      'Antimicrobial mechanisms & resistance',
+      'Tuberculosis & HIV pharmacotherapy',
+      'Malaria, fungal & parasitic infections',
+      'Antimicrobial stewardship',
+    ],
+    accentColor: '#059669',
+  },
+  {
+    number: 3,
+    title: 'Endocrine, Metabolic & Gastrointestinal Pharmacology',
+    shortTitle: 'Endocrine & GI',
+    range: '101–150',
+    areas: [
+      'Insulin physiology & diabetes mellitus',
+      'Thyroid, adrenal & calcium/bone metabolism',
+      'Gastric acid regulation & GI motility',
+      'Inflammatory bowel disease',
+      'Gout & purine metabolism',
+    ],
+    accentColor: '#7C3AED',
+  },
+  {
+    number: 4,
+    title: 'CNS, Psychiatry, Anaesthesia & Pain',
+    shortTitle: 'CNS, Psych & Pain',
+    range: '151–200',
+    areas: [
+      'GABA, glutamate, dopamine & serotonin',
+      'Epilepsy, Parkinson’s & Alzheimer’s disease',
+      'Mood & psychotic disorders',
+      'General & local anaesthesia',
+      'Pain physiology & analgesia',
+    ],
+    accentColor: '#DC2626',
+  },
+  {
+    number: 5,
+    title: 'Respiratory, Allergy, Haematology, Oncology & Immunology',
+    shortTitle: 'Resp, Haem & Onc',
+    range: '201–250',
+    areas: [
+      'Asthma, COPD & histamine hypersensitivity',
+      'Haematopoiesis & anaemia',
+      'Coagulation, thrombosis & fibrinolysis',
+      'Cancer biology & cytotoxic/targeted agents',
+      'Immunosuppression & biologics',
+    ],
+    accentColor: '#D97706',
+  },
+  {
+    number: 6,
+    title: 'Reproductive, Emergency, Dermatological, Ophthalmic & Specialist',
+    shortTitle: 'Specialist & Emergency',
+    range: '251–300',
+    areas: [
+      'Reproductive endocrinology & obstetrics',
+      'Dermatology & ophthalmology',
+      'Clinical toxicology & antidotes',
+      'Vaccinology & immunisation',
+      'Emergency pharmacology',
+    ],
+    accentColor: '#0F766E',
+  },
+];
